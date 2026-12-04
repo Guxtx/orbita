@@ -6,6 +6,7 @@
 <title>Órbita — Matemática e Física Quântica</title>
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
+<script src="downloads.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#pratica">Ir para a prática</a>
@@ -16,6 +17,7 @@
     <a href="#inicio"><span aria-hidden="true">⌂</span> Início</a>
     <a href="#pratica"><span aria-hidden="true">◈</span> Praticar</a>
     <a href="#progresso"><span aria-hidden="true">▥</span> Progresso</a>
+    <a href="#downloads"><span aria-hidden="true">↓</span> Downloads</a>
   </nav>
   <div class="sidebar-foot">Matemática &amp; Física Quântica</div>
 </aside>
@@ -59,6 +61,22 @@
     <div class="section-head"><div><h2>Seu progresso</h2><p id="progress-text"></p></div><button class="secondary" id="review" disabled>Revisar erros</button></div>
     <div id="subject-progress" class="subject-progress"></div>
     <p id="review-count" class="review-count"></p>
+  </section>
+  <section class="progress downloads" id="downloads">
+    <h2>Downloads</h2>
+    <div class="download-options">
+      <article>
+        <h3>Estudar offline</h3>
+        <p>Abra o arquivo HTML no navegador para praticar sem internet. O progresso da cópia offline fica separado do site.</p>
+        <a class="primary" id="offline-download" href="https://guxtx.github.io/orbita/#downloads">Baixar pelo site</a>
+        <p id="download-status" role="status"></p>
+      </article>
+      <article>
+        <h3>Projeto completo</h3>
+        <p>Baixe o código e as imagens do GitHub. Extraia o ZIP e abra o arquivo index.html para usar o app.</p>
+        <a class="secondary" href="https://github.com/Guxtx/orbita/archive/refs/heads/main.zip">Baixar projeto ZIP</a>
+      </article>
+    </div>
   </section>
 </main>
 </div>
