@@ -1,5 +1,5 @@
 async function fetchAsset(url) {
-  const response = await fetch(url);
+  const response = await fetch(url, { cache: "no-cache" });
   if (!response.ok) throw new Error("Arquivo indisponível");
   return response;
 }
@@ -18,7 +18,7 @@ async function createOfflineCopy() {
   // Use the original markup so the download never includes a student's answers.
   const html = await (await fetchAsset("index.html")).text();
   const copy = new DOMParser().parseFromString(html, "text/html");
-  copy.querySelector('script[src="downloads.js"]').remove();
+  copy.querySelector('script[src^="downloads.js"]').remove();
   const files = new Map();
   const elements = copy.querySelectorAll('link[rel="stylesheet"], script[src], img[src]');
   await Promise.all(Array.from(elements, async (element) => {
